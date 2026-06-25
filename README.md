@@ -126,3 +126,26 @@ The SQL agent only ever runs against an in-memory DuckDB view of your uploaded d
   <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
 </div>
+
+---
+
+## 🔗 Repository
+
+This project can be published to GitHub at: https://github.com/SiripuramAbhinayReddy/Datazen
+
+If you see this README in a local copy, follow the "Quick Start" above to run the app locally.
+
+## Contributing
+
+- Create a new branch for features or bugfixes.
+- Open a PR describing your change and include screenshots for UI work.
+- Run tests (if any) and ensure formatting with `black` / `ruff` before submitting.
+
+## License
+
+This project is provided under the MIT License — copy the `LICENSE` file into this repository if you want to apply it.
+
+## Contact
+
+Project author: Siripuram Abhinay Reddy — https://github.com/SiripuramAbhinayReddy
+
