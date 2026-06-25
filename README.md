@@ -148,7 +148,7 @@ This project is provided under the MIT License — copy the `LICENSE` file into 
 ## Contact
 
 Project authors: 
-Siripuram Abhinay Reddy - https://github.com/SiripuramAbhinayReddy
-Marpally Anuraag - https://github.com/anuraagm555
+- Siripuram Abhinay Reddy - (https://github.com/SiripuramAbhinayReddy)
+- Marpally Anuraag - (https://github.com/anuraagm555)
 
 
