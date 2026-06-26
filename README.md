@@ -150,5 +150,6 @@ This project is provided under the MIT License — copy the `LICENSE` file into 
 Project authors: 
 - Siripuram Abhinay Reddy - (https://github.com/SiripuramAbhinayReddy)
 - Marpally Anuraag - (https://github.com/anuraagm555)
+- Aishwarya Pendota - (https://github.com/Aishwarya804)
 
 
